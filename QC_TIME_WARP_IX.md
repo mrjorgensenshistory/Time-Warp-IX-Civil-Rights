@@ -39,3 +39,11 @@ Title "Time Warp IX: Civil Rights", 5 cards with the right names, 34 timeline ti
 
 ## Not tested
 A student Chromebook; MP3 playback in the headless run (files verified, played live in VII and VIII).
+
+## Go-live, 12/24 late evening (Pacific)
+- Repo `mrjorgensenshistory/Time-Warp-IX-Civil-Rights` created public, Pages enabled (legacy build, main / root), status `built`.
+- Live HEAD check: index, five route pages, worksheet PDF, three MP3s, all 113 referenced photos and 34 GIFs → 162 assets, all 200.
+- One real run on the live Switzer page as 99999 "Test / Delete Me", Period 4: 25 slides to the review slide, one POST to the ACE
+  Game Tracker, price.mp3 playing. The tracker script created `Tracker — Time Warp IX Civil Rights (25-26)` in Drive
+  (id `11GsCF9yathxzlYuy6jPfB1sPCRREAK-IfjESzVEd2EQ`). **Mike: delete the 99999 row before class.**
+- Live URL: https://mrjorgensenshistory.github.io/Time-Warp-IX-Civil-Rights/
