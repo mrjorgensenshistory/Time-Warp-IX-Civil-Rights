@@ -130,7 +130,7 @@ add(id="zg4", type="gameover", cut="paper", back="z5",
     buttons=[dict(text="Try Again (Back to Start)", target="BACK")])
 
 # ---------------------------------------------------------------- April 19, 1967
-add(id="z6", type="story", year="APRIL 19, 1967 · HOPKINTON · NOON", title="BIB 261", photo="switzer_boston_1981.jpg", sfx="whistle", tick="1967-boston",
+add(id="z6", type="story", year="APRIL 19, 1967 · HOPKINTON · NOON", title="BIB 261", photo="shared_boston_marathon.jpg", sfx="whistle", tick="1967-boston",
     lines=["Patriots' Day. Freezing rain, sleet, snow. <em>Oddly, the weather didn't concern me; we'd trained five months in weather like this.</em>",
            "Arnie and Tom collect our packets. Mine says 261. About 740 runners are entered. There is no qualifying time; anyone with a card and $3 is in.",
            "I keep my gray sweatsuit on over the burgundy shorts and top and <em>pinned my numbers on my sweatshirt and not my burgundy top.</em> I keep my lipstick. <em>I always wear lipstick. What's wrong with that?</em>",
@@ -306,7 +306,7 @@ add(id="zg10", type="gameover", cut="clock", back="z20",
 add(id="zg11", type="gameover", cut="broke", back="z20",
     lines=["Avon pays for one women's marathon in New York. It is a fine day. One country, one city, one result sheet, no plan for the next 24.",
            "A year later the budget is cut, and I have a scrapbook and no numbers to take to the IOC."],
-    fact="What really happened: she sold Avon a worldwide series with a goal attached. <q>I told Avon we could get the marathon into the Olympics.</q> It ran 1978–1984: <q>Eventually, we had races in 27 countries for over a million women, 400 races.</q> She asked for $30,000 and got it: <q>That's when I learned you should ask for what you're worth.</q>",
+    fact="What really happened: she sold Avon a worldwide series with a goal attached. <q>I told Avon we could get the marathon into the Olympics.</q> It ran 1978–1984: <q>Eventually, we had races in 27 countries for over a million women, 400 races.</q>",
     buttons=[dict(text="Try Again (Back to Start)", target="BACK")])
 
 add(id="z21", type="story", year="MARCH 19, 1978 → AUGUST 3, 1980", title="TWENTY-SEVEN COUNTRIES", photo="switzer_moller_1984b.jpg",
@@ -329,9 +329,9 @@ add(id="z22", type="decision", year="FEBRUARY 23, 1981 · LOS ANGELES", title="T
              dict(text="Wait. Let the national federations bring it to the full IOC session in September.", target="zg12")])
 
 add(id="zg12", type="gameover", cut="clock", back="z22",
-    lines=["I wait for September. The Executive Board in February votes on what is in front of it, and what is in front of it is the organizers' word that the Games are too large.",
-           "The full session in Baden-Baden ratifies what the board decided. Nothing."],
-    fact="What really happened: <q>We had the participation, we had the sponsorship, we were on media all over the place and we had performances and we had the international representation that they essentially had to vote</q>. The Executive Board approved the women's marathon on February 23, 1981, <q>by a vote of nine to one</q>; the full session ratified it in September.",
+    lines=["I wait for September. The Executive Board in February votes on what is in front of it: the organizers' word that the Games are too large.",
+           "The full session in Baden-Baden ratifies the board. Nothing."],
+    fact="What really happened: <q>We had the participation, we had the sponsorship, we were on media all over the place</q>; the IOC <q>essentially had to vote</q>. The board approved the women's marathon on February 23, 1981, <q>by a vote of nine to one</q>; the full session ratified it in September.",
     buttons=[dict(text="Try Again (Back to Start)", target="BACK")])
 
 add(id="z23", type="story", year="FEBRUARY 23, 1981 → JUNE 6, 1983", title="NINE TO ONE", photo="switzer_opening_1984.jpg",

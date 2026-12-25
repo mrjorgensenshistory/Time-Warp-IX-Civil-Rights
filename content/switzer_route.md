@@ -92,7 +92,7 @@ Voice rule: strict first person, present tense. Quoted words (q / em) are the pe
 
 ## z6 — BIB 261 (story)
 **When:** APRIL 19, 1967 · HOPKINTON · NOON
-**Photo:** images/switzer_boston_1981.jpg
+**Photo:** images/shared_boston_marathon.jpg
 **Anchor SFX:** whistle
 **Timeline bar:** lights `1967-boston`
 > Patriots' Day. Freezing rain, sleet, snow. Oddly, the weather didn't concern me; we'd trained five months in weather like this.
@@ -285,7 +285,7 @@ Voice rule: strict first person, present tense. Quoted words (q / em) are the pe
 **Photo:** the decision's photo, greyed, under the meme · **Game-over meme family:** broke
 > Avon pays for one women's marathon in New York. It is a fine day. One country, one city, one result sheet, no plan for the next 24.
 > A year later the budget is cut, and I have a scrapbook and no numbers to take to the IOC.
-> _What really happened: she sold Avon a worldwide series with a goal attached. I told Avon we could get the marathon into the Olympics. It ran 1978–1984: Eventually, we had races in 27 countries for over a million women, 400 races. She asked for $30,000 and got it: That's when I learned you should ask for what you're worth._
+> _What really happened: she sold Avon a worldwide series with a goal attached. I told Avon we could get the marathon into the Olympics. It ran 1978–1984: Eventually, we had races in 27 countries for over a million women, 400 races._
 **Buttons:** [Try Again (Back to Start) → BACK]
 
 ## z21 — TWENTY-SEVEN COUNTRIES (story)
@@ -308,9 +308,9 @@ Voice rule: strict first person, present tense. Quoted words (q / em) are the pe
 
 ## zg12 —  (gameover)
 **Photo:** the decision's photo, greyed, under the meme · **Game-over meme family:** trombone
-> I wait for September. The Executive Board in February votes on what is in front of it, and what is in front of it is the organizers' word that the Games are too large.
-> The full session in Baden-Baden ratifies what the board decided. Nothing.
-> _What really happened: We had the participation, we had the sponsorship, we were on media all over the place and we had performances and we had the international representation that they essentially had to vote. The Executive Board approved the women's marathon on February 23, 1981, by a vote of nine to one; the full session ratified it in September._
+> I wait for September. The Executive Board in February votes on what is in front of it: the organizers' word that the Games are too large.
+> The full session in Baden-Baden ratifies the board. Nothing.
+> _What really happened: We had the participation, we had the sponsorship, we were on media all over the place; the IOC essentially had to vote. The board approved the women's marathon on February 23, 1981, by a vote of nine to one; the full session ratified it in September._
 **Buttons:** [Try Again (Back to Start) → BACK]
 
 ## z23 — NINE TO ONE (story)
